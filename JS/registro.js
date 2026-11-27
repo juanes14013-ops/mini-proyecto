@@ -44,3 +44,41 @@ function validarPassword() {
 nombre.addEventListener("input", validarNombre);
 correo.addEventListener("input", validarCorreo);
 password.addEventListener("input", validarPassword);
+
+
+
+form.addEventListener("submit", function (event) {
+
+  event.preventDefault();
+
+  if (!validarNombre() || !validarCorreo() || !validarPassword()) {
+    return;
+  }
+
+
+  let usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+
+
+  if (usuarios.find(usuario => usuario.correo.toLowerCase() === correo.value.trim().toLowerCase())) {
+    alert("Este correo ya está registrado");
+    return;
+  }
+
+  const nuevoUsuario = {
+    nombre: nombre.value.trim(),
+    correo: correo.value.trim(),
+    password: password.value
+  };
+
+  usuarios.push(nuevoUsuario);
+
+
+  localStorage.setItem("usuarios", JSON.stringify(usuarios));
+
+  alert("Registro exitoso");
+
+  form.reset();
+
+  window.location.href = "login.html";
+
+});
