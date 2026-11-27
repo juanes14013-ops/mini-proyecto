@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Parque de Diversiones</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <h1>Bienvenido al Parque de Diversiones</h1>
+        <h2 id="bienvenida"></h2>
+        <p>Has iniciado sesión correctamente.</p>
+        <button id="cerrarSesion">Cerrar sesión</button>
+    </div>
+
+    <div class="contenedor">
+        <h2>Registro de visitantes</h2>
+
+        <form id="formularioRegistro">
+
+            <label>Nombres:</label>
+            <input type="text" name="nombres">
+
+            <label>Apellidos:</label>
+            <input type="text" name="apellidos">
+
+            <label>Tipo de documento:</label>
+            <select name="tipoDocumento">
+                <option value="">Seleccione</option>
+                <option value="CC">Cédula</option>
+                <option value="TI">Tarjeta de identidad</option>
+                <option value="CE">Cédula de extranjería</option>
+            </select>
+
+            <label>Número de documento:</label>
+            <input type="text" name="documento">
+
+            <label>Fecha de nacimiento:</label>
+            <input type="date" name="fechaNacimiento">
+
+            <label>Correo electrónico:</label>
+            <input type="email" name="correo">
+
+            <label>Teléfono:</label>
+            <input type="tel" name="telefono">
+
+            <label>Ciudad:</label>
+            <input type="text" name="ciudad">
+
+            <label>Fecha de visita:</label>
+            <input type="date" name="fechaVisita">
+
+            <label>Cantidad de visitantes:</label>
+            <input type="number" name="cantidad">
+
+            <label>Tipo de entrada:</label>
+            <select name="tipoEntrada">
+                <option value="">Seleccione</option>
+                <option value="General">General</option>
+                <option value="VIP">VIP</option>
+                <option value="Familiar">Familiar</option>
+            </select>
+
+            <label>Horario de ingreso:</label>
+            <input type="time" name="horario">
+
+            <label>Atracción favorita:</label>
+            <select name="atraccion">
+                <option value="">Seleccione</option>
+                <option value="Montaña rusa">Montaña rusa</option>
+                <option value="Rueda de Chicago">Rueda de Chicago</option>
+                <option value="Carros chocones">Carros chocones</option>
+                <option value="Casa del terror">Casa del terror</option>
+                <option value="Barco pirata">Barco pirata</option>
+            </select>
+
+            <label>Nombre del acompañante:</label>
+            <input type="text" name="acompanante">
+
+            <label>Teléfono de emergencia:</label>
+            <input type="tel" name="emergencia">
+
+            <label>Método de pago:</label>
+            <select name="pago">
+                <option value="">Seleccione</option>
+                <option value="Efectivo">Efectivo</option>
+                <option value="Tarjeta">Tarjeta</option>
+                <option value="Transferencia">Transferencia</option>
+            </select>
+
+            <label>Observaciones:</label>
+            <textarea name="observaciones"></textarea>
+
+            <button type="submit">Registrar visitante</button>
+
+        </form>
+    </div>
+
+    <div class="contenedor">
+        <h2>Visitantes registrados</h2>
+        <div id="registros"></div>
+    </div>
+
+    <script src="js/inicio.js"></script>
+
+</body>
+</html>
